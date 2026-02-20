@@ -81,7 +81,7 @@ const About = () => {
             </div>
 
             {/* Download Resume Button */}
-            <a href="/public/resume.pdf" download>
+            <a href="/resume.pdf" download>
               <Button
                 size="lg"
                 className="bg-primary hover:bg-primary/90 text-primary-foreground mt-6"

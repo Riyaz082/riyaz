@@ -378,7 +378,7 @@ const Experience = () => {
                 </div>
               </div>
 
-              <a href="/public/resume.pdf" download>
+              <a href="/resume.pdf" download>
                 <Button
                   variant="outline"
                   className="border-primary text-primary hover:bg-primary hover:text-primary-foreground font-mono transition-all duration-300"
