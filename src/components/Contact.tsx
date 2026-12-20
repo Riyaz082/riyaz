@@ -37,7 +37,7 @@ const Contact = () => {
 
     try {
       await emailjs.send(
-        "service_74qfug9",     // Replace
+        "service_9yr2sll",     // Replace
         "template_kyiy1uv",    // Replace
         {
           from_name: formData.name,
